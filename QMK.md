@@ -1,4 +1,5 @@
 26x boot flow
+
 [original FW]
 1. 0x04 reset vector = 0xd9
 2. [0xd8] jump to 0x7801 flash boot loader
