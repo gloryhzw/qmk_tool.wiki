@@ -20,3 +20,6 @@
         `jump_vector(SECOND_STAGE_VECTOR);  // jump 0x200 for normal boot`
     `}`
 `}`
+
+
+https://developer.arm.com/documentation/dui0497/a/the-cortex-m0-processor/exception-model/vector-table
