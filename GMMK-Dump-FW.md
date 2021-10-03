@@ -1,11 +1,12 @@
 Follow Paul's guide: https://github.com/PaulGameDev/GMMK_RE
-
-J1 5V
-J2 GND
-J3 SWCLK
-J4 SWDIO
-J5 TBD
-J6 TBD
+Pin  | Definition
+------------- | -------------
+J1| 5V
+J2| GND
+J3| SWCLK
+J4| SWDIO
+J5| TBD
+J6| TBD
 
 ----
 Tape wire dump
