@@ -21,7 +21,7 @@
     `}`
 `}`
 
-Vector table
+* Vector table
 https://developer.arm.com/documentation/dui0497/a/the-cortex-m0-processor/exception-model/vector-table
-Instruction cycles
+* Instruction cycles
 https://developer.arm.com/documentation/ddi0432/c/programmers-model/instruction-set-summary?lang=en
