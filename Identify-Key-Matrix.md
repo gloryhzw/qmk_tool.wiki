@@ -1,0 +1,1 @@
+Identify key matrix of GMMK compact
