@@ -1,5 +1,6 @@
 ## Introduction
-GMMK Full/TKL VIA + OpenRGB all in one solution. Now we have full keyboard config functionality: config keymap and run openrgb (not simultaneously).
+GMMK Full/TKL VIA + OpenRGB all in one solution. Now we have full keyboard config functionality: config keymap by VIA and run openrgb (not simultaneously).
+
 ![](https://media.discordapp.net/attachments/817767064311431189/903298033461100615/unknown.png)
 
 ## Prepare
