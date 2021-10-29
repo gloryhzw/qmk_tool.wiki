@@ -7,8 +7,8 @@ GMMK Full/TKL VIA + OpenRGB all in one solution. Now we have full keyboard confi
 **1. Install VIA https://github.com/the-via/releases/releases/tag/v1.3.1**
 * File -> Import keymap to let the keyboard detected
 * VIA Keymaps (kudos to Dorek)
-* FULL  [GMMK Full](https://cdn.discordapp.com/attachments/817767064311431189/903326324943372358/gmmk_full_ansi.json)
-* TKL   [GMMK TKL](https://cdn.discordapp.com/attachments/817767064311431189/903396891759366235/gmmk_tkl_ansi.json)
+    * FULL  [GMMK Full](https://cdn.discordapp.com/attachments/817767064311431189/903326324943372358/gmmk_full_ansi.json)
+    * TKL   [GMMK TKL](https://cdn.discordapp.com/attachments/817767064311431189/903396891759366235/gmmk_tkl_ansi.json)
 
 **2. Install OpenRGB**
 * https://openrgb.org/index.html (Download Pipeline Version at the end of page)
