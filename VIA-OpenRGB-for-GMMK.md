@@ -21,7 +21,7 @@ GMMK Full/TKL VIA + OpenRGB all in one solution. Now we have full keyboard confi
 
 ## Description
 **The keyboard is default in OpenRGB mode after bootup. When you want to connect it to VIA, you have to switch to VIA mode by FN+Q combo key.**
-** FN+Q is a toggle to switch between OpenRGB mode and VIA mode. Remember, do not run VIA and OpenRGB programs at the same time, only one at a time.**
+**FN+Q is a toggle to switch between OpenRGB mode and VIA mode. Remember, do not run VIA and OpenRGB programs at the same time, only one at a time.**
 
 ## Reference
 * Join the discord https://discord.com/channels/805578807477534750/817767064311431189
