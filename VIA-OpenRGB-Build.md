@@ -1,6 +1,6 @@
 ## Introduction
-GMMK Full/TKL VIA + OpenRGB all in one solution
-![](https://media.discordapp.net/attachments/817767064311431189/903326334376362055/unknown.png)
+GMMK Full/TKL VIA + OpenRGB all in one solution. Now we have full keyboard config functionality: config keymap and run openrgb (not simultaneously).
+![](https://media.discordapp.net/attachments/817767064311431189/903298033461100615/unknown.png)
 
 ## Prepare
 1. Install VIA https://github.com/the-via/releases/releases/tag/v1.3.1
