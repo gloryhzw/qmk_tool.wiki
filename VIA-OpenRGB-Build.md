@@ -1,0 +1,28 @@
+## Introduction
+GMMK Full/TKL VIA + OpenRGB all in one solution
+![](https://media.discordapp.net/attachments/817767064311431189/903326334376362055/unknown.png)
+
+## Prepare
+1. Install VIA https://github.com/the-via/releases/releases/tag/v1.3.1
+* File -> Import keymap to let the keyboard detected
+* Keymaps (kudos to Dorek)
+* https://cdn.discordapp.com/attachments/817767064311431189/903326324943372358/gmmk_full_ansi.json
+* https://cdn.discordapp.com/attachments/817767064311431189/903396891759366235/gmmk_tkl_ansi.json
+
+
+2. Install OpenRGB 
+* https://openrgb.org/index.html (Download Pipeline Version at the end of page)
+* https://github.com/gloryhzw/qmk_tool/wiki/OpenRGB
+3. Install QMK FW https://github.com/gloryhzw/qmk_tool/wiki/Flash-26X-QMK-firmware
+* Use the QMK FW here
+    * REV2 https://cdn.discordapp.com/attachments/817767064311431189/903321996455182407/gmmk_full_rev2_via.bin
+    * REV3 https://cdn.discordapp.com/attachments/817767064311431189/903323180112937042/gmmk_full_rev3_via.bin
+
+
+## Description
+**The keyboard is default in OpenRGB mode. When you want to connect it to VIA, you have to switch to the VIA mode by FN+Q.**
+**The FN+Q is a toggle to switch between OpenRGB mode and VIA mode and do not run VIA and OpenRGB programs at the same time, only one at a time.**
+
+## Reference
+* Join the discord https://discord.com/channels/805578807477534750/817767064311431189
+* How to use VIA https://www.keychron.com/blogs/archived/how-to-use-via-to-program-your-keyboard
