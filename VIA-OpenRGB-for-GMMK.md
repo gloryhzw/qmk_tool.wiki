@@ -18,8 +18,8 @@ GMMK Full/TKL VIA + OpenRGB all in one solution. Now we have full keyboard confi
 
 **3. Install QMK FW https://github.com/gloryhzw/qmk_tool/wiki/Flash-26X-QMK-firmware**
 * Use the QMK FW here
-    * REV2 [gmmk_full_rev2_via.bin](https://cdn.discordapp.com/attachments/817767064311431189/903641267488055306/gmmk_full_rev2_via.bin)
-    * REV3 [gmmk_full_rev3_via.bin](https://cdn.discordapp.com/attachments/817767064311431189/903641264451362837/gmmk_full_rev3_via.bin)
+    * REV2 [gmmk_full_rev2_via.bin](https://cdn.discordapp.com/attachments/817767064311431189/905055602571632741/gmmk_full_rev2_via.bin)
+    * REV3 [gmmk_full_rev3_via.bin](https://cdn.discordapp.com/attachments/817767064311431189/905055602349322291/gmmk_full_rev3_via.bin)
 
 
 ## Description
