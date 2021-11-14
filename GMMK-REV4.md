@@ -1,5 +1,5 @@
 * 8051 MCU, 8KB SRAM, 64KB Flash
-* maintain 2 17A SPI RGB controller as rev3, but the MCU is changed from sonix 268 to CH555.
+* maintain 2 17A SPI RGB controllers as rev3, but the MCU is changed from sonix 268 to CH555, not supported by Sonix QMK...
 * 28A = CH555, pdf http://www.wch.cn/products/CH555.html
 
 
