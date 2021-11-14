@@ -2,10 +2,10 @@ Welcome to the qmk_tool wiki!
 
 [GMMK]
 Revisions
-rev1: IS31FL3731    , NOT SUPPORTED, red led color only
-rev2: VS12L03A (I2C), SN before SNSS12116xxxxx
-rev3: VS12L17A (SPI), SN equal or after SNSS12116xxxxx
-rev4: VS12L28A (SPI), NOT SUPPORTED (28A = CH555, a 8051 chip)
+* rev1: IS31FL3731    , NOT SUPPORTED, red led color only
+* rev2: VS12L03A (I2C), SN before SNSS12116xxxxx
+* rev3: VS12L17A (SPI), SN equal or after SNSS12116xxxxx
+* rev4: VS12L28A (SPI), NOT SUPPORTED (28A = CH555, a 8051 chip)
 
 [Newbie Guide]
 https://github.com/CanUnesi/QMK-on-K6#readme
