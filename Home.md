@@ -7,11 +7,11 @@ Revisions
 * rev3: VS12L17A (SPI), SN equal or after SNSS12116xxxxx
 * [rev4](https://github.com/gloryhzw/qmk_tool/wiki/GMMK-REV4): VS12L28A (SPI), NOT SUPPORTED (28A = CH555, a 8051 chip)
 
-[Newbie Guide]
+[QMK Newbie Guide]
 https://github.com/CanUnesi/QMK-on-K6#readme
 
 
 ***
 
-GMMK SWD/DUMP: https://github.com/gloryhzw/qmk_tool/wiki/GMMK-Dump-FW
-TEST SCAN RATE: https://blog.seethis.link/scan-rate-estimator/
+* GMMK SWD/DUMP: https://github.com/gloryhzw/qmk_tool/wiki/GMMK-Dump-FW
+* TEST SCAN RATE: https://blog.seethis.link/scan-rate-estimator/
