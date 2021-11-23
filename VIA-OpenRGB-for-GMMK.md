@@ -3,6 +3,11 @@ GMMK Full/TKL VIA + OpenRGB all in one solution. Now we have full keyboard confi
 
 ![](https://media.discordapp.net/attachments/817767064311431189/903604312482144256/unknown.png)
 
+## Benefits compared to stock FW
+1. VIA: fully customizable keymap
+2. OpenRGB: fully customizable RGB effects
+3. QMK: Better performance and input latency
+
 ## Prepare
 **1. Install VIA https://github.com/the-via/releases/releases/tag/v1.3.1**
 * File -> Import keymap to let the keyboard detected
