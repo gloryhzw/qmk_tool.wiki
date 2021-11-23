@@ -6,7 +6,7 @@ GMMK Full/TKL VIA + OpenRGB all in one solution. Now we have full keyboard confi
 ## Benefits compared to stock FW
 1. VIA: fully customizable keymap
 2. OpenRGB: fully customizable RGB effects
-3. QMK: Better performance and input latency
+3. QMK: Better performance and input latency (if u can feel it)
 
 ## Prepare
 **1. Install VIA https://github.com/the-via/releases/releases/tag/v1.3.1**
