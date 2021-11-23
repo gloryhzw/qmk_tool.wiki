@@ -12,10 +12,10 @@ GMMK Full/TKL VIA + OpenRGB all in one solution. Now we have full keyboard confi
 **1. Install VIA https://github.com/the-via/releases/releases/tag/v1.3.1**
 * File -> Import keymap to let the keyboard detected
 * VIA Keymaps (kudos to Dorek)
-    * FULL  [ANSI](https://cdn.discordapp.com/attachments/817767064311431189/904397127327821884/gmmk_full_ansi.json)
-[ISO](https://cdn.discordapp.com/attachments/817767064311431189/904397141567496192/gmmk_full_iso.json)
-    * TKL   [ANSI](https://cdn.discordapp.com/attachments/817767064311431189/904397157434548244/gmmk_tkl_ansi.json)
-[ISO](https://cdn.discordapp.com/attachments/817767064311431189/904397169413464104/gmmk_tkl_iso.json)
+    * FULL  [ANSI](https://cdn.discordapp.com/attachments/817767064311431189/912654578623848448/VIA_gmmk_full_ansi.json)
+[ISO](https://cdn.discordapp.com/attachments/817767064311431189/912654578820984832/VIA_gmmk_full_iso.json)
+    * TKL   [ANSI](https://cdn.discordapp.com/attachments/817767064311431189/912654533669302342/VIA_gmmk_tkl_ansi.json)
+[ISO](https://cdn.discordapp.com/attachments/817767064311431189/912654533962907648/VIA_gmmk_tkl_iso.json)
 
 **2. Install OpenRGB**
 * Download Pipeline Version at the end of page https://openrgb.org/index.html
