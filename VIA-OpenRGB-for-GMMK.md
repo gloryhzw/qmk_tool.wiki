@@ -32,7 +32,7 @@ GMMK Full/TKL VIA + OpenRGB all in one solution. Now we have full keyboard confi
     * REV3 [ANSI](https://cdn.discordapp.com/attachments/817767064311431189/912375793127157860/gmmk_tkl_rev3_via_ansi.bin) [ISO](https://cdn.discordapp.com/attachments/817767064311431189/912376425129074688/gmmk_tkl_rev3_via_iso.bin)
 
 ## Description
-**The keyboard is default in OpenRGB mode after bootup. To connect it to VIA, you have to switch to VIA mode by FN+Q combo key.**
+**The keyboard defaults in OpenRGB mode. To connect it to VIA, you have to switch to VIA mode by FN+Q combo key.**
 **FN+Q is a toggle to switch between OpenRGB mode and VIA mode. Remember, do not run VIA and OpenRGB programs at the same time, only one at a time.**
 
 Note: 
