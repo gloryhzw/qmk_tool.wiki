@@ -18,10 +18,13 @@ GMMK Full/TKL VIA + OpenRGB all in one solution. Now we have full keyboard confi
 
 **3. Install QMK FW https://github.com/gloryhzw/qmk_tool/wiki/Flash-26X-QMK-firmware**
 * Use the QMK FW here
+* FULL
     * REV2 [ISO](https://cdn.discordapp.com/attachments/817767064311431189/905055602571632741/gmmk_full_rev2_via.bin)
      [ANSI](https://cdn.discordapp.com/attachments/817767064311431189/905784634892226590/gmmk_full_rev2_via.bin)
     * REV3 [gmmk_full_rev3_via.bin](https://cdn.discordapp.com/attachments/817767064311431189/905055602349322291/gmmk_full_rev3_via.bin)
-
+* TKL
+    * REV2 [ISO](https://cdn.discordapp.com/attachments/817767064311431189/912387813683638342/gmmk_tkl_rev2_via.bin)
+    * REV3 [ANSI](https://cdn.discordapp.com/attachments/817767064311431189/912375793127157860/gmmk_tkl_rev3_via_ansi.bin) [ISO](https://cdn.discordapp.com/attachments/817767064311431189/912376425129074688/gmmk_tkl_rev3_via_iso.bin)
 
 ## Description
 **The keyboard is default in OpenRGB mode after bootup. When you want to connect it to VIA, you have to switch to VIA mode by FN+Q combo key.**
