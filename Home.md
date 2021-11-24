@@ -1,6 +1,6 @@
 Welcome to the qmk_tool wiki!
 
-[GMMK]
+[GMMK1]
 Revisions
 * rev1: IS31FL3731    , NOT SUPPORTED, red led color only
 * rev2: VS11K13A + VS12L03A (I2C), SN before SNSS12116xxxxx
@@ -8,6 +8,8 @@ Revisions
 * [rev4](https://github.com/gloryhzw/qmk_tool/wiki/GMMK-REV4): VS12L28A + VS12L17A (SPI), NOT SUPPORTED (28A = CH555, a 8051 chip)
      * rev4 SNs since 2021/Nov: [SNSS121360](https://www.reddit.com/r/glorious/comments/qtw4vg/help_pls/) 
      * It looks like all GMMKs from official website are now rev4 and lots of quality issues reported in reddit...
+
+[GMMK 2] WestBerry STM32 pin-2-pin and official QMK support, will be a monster if the spec is right.
 
 [QMK Newbie Guide]
 https://github.com/CanUnesi/QMK-on-K6#readme
