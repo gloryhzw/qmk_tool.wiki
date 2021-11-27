@@ -43,3 +43,4 @@ Note:
 ## Reference
 * Join the discord https://discord.com/channels/805578807477534750/817767064311431189
 * How to use VIA https://www.keychron.com/blogs/archived/how-to-use-via-to-program-your-keyboard
+* Create VIA json keymap https://get.vial.today/docs/porting-to-via.html
