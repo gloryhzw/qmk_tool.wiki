@@ -6,6 +6,7 @@ Revisions
 * rev2: VS11K13A + VS12L03A (I2C), SN before SNSS12116xxxxx
 * rev3: VS11K13A + VS12L17A (SPI), SN equal or after SNSS12116xxxxx
 * [rev4](https://github.com/gloryhzw/qmk_tool/wiki/GMMK-REV4): VS12L28A + VS12L17A (SPI), NOT SUPPORTED (28A = CH555, a 8051 chip)
+     * RULE OF THUMB: purchased from glorious website since 2021 November = REV4 
      * rev4 SNs since 2021/Nov: [SNSS121360](https://www.reddit.com/r/glorious/comments/qtw4vg/help_pls/) 
      * It looks like all GMMKs from official website are now rev4 and lots of quality issues reported in reddit...
 
