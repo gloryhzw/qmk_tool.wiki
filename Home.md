@@ -18,8 +18,13 @@ Revisions
 
 [GMMK 2] WestBerry STM32 pin-2-pin and official QMK support, will be a monster if the spec is right.
 
+***
+
 [QMK Newbie Guide]
-https://github.com/CanUnesi/QMK-on-K6#readme
+
+2 ways to customize keymap
+1. [NO FW BUILDING, recommended] Use VIA enabled FW (https://github.com/gloryhzw/qmk_tool/wiki/VIA-OpenRGB-for-GMMK)
+2. [FW BUILDING] Modify the keymap and build your own QMK FW. Follow step 2 at https://github.com/CanUnesi/QMK-on-K6#readme 
 
 
 ***
