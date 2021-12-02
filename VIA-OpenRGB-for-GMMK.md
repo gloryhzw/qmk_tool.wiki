@@ -19,7 +19,7 @@ GMMK Full/TKL VIA + OpenRGB all in one solution. Now we have full keyboard confi
 
 **2. Install OpenRGB**
 * Download Pipeline Version at the end of page https://openrgb.org/index.html
-* Modify openrgb.json for QMK detection https://github.com/gloryhzw/qmk_tool/wiki/OpenRGB
+* Setup OpenRGB as follows [click me](https://media.discordapp.net/attachments/817767064311431189/915942015093575700/unknown.png)
 
 **3. Install QMK FW https://github.com/gloryhzw/qmk_tool/wiki/Flash-26X-QMK-firmware**
 * Use the QMK FW here
