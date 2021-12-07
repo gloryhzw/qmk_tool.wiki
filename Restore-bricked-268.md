@@ -3,3 +3,4 @@
 3. Assert reset pin
 4. Attach SWD
 5. De-assert reset pin
+6. Restore FW by SWD
