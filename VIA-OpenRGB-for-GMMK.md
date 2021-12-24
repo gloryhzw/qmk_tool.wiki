@@ -34,8 +34,8 @@ GMMK Full/TKL VIA + OpenRGB all in one solution. Now we have full keyboard confi
 (https://cdn.discordapp.com/attachments/817767064311431189/912376425129074688/gmmk_tkl_rev3_via_iso.bin)
 
 * Compact
-    * REV2 [ISO]()
-    * REV3 [ISO]()
+    * REV2 [ISO](https://cdn.discordapp.com/attachments/817767064311431189/923924452209750086/gmmk_compact_rev2_via.bin)
+    * REV3 [ISO](https://cdn.discordapp.com/attachments/817767064311431189/923924452444635146/gmmk_compact_rev3_via.bin)
 
 ## Description
 **The keyboard defaults in OpenRGB mode. **To connect it to VIA, you have to switch to VIA mode by FN+Q combo key.****
