@@ -16,6 +16,7 @@ GMMK Full/TKL VIA + OpenRGB all in one solution. Now we have full keyboard confi
 [ISO](https://cdn.discordapp.com/attachments/817767064311431189/912654578820984832/VIA_gmmk_full_iso.json)
     * TKL   [ANSI](https://cdn.discordapp.com/attachments/817767064311431189/912654533669302342/VIA_gmmk_tkl_ansi.json)
 [ISO](https://cdn.discordapp.com/attachments/817767064311431189/912654533962907648/VIA_gmmk_tkl_iso.json)
+    * Compact
 
 **2. Install OpenRGB**
 * Download Pipeline Version [click me](https://openrgb.org/index.html#pipeline)
@@ -29,7 +30,12 @@ GMMK Full/TKL VIA + OpenRGB all in one solution. Now we have full keyboard confi
     * REV3 [gmmk_full_rev3_via.bin](https://cdn.discordapp.com/attachments/817767064311431189/905055602349322291/gmmk_full_rev3_via.bin)
 * TKL
     * REV2 [ISO](https://cdn.discordapp.com/attachments/817767064311431189/916346055581397043/gmmk_tkl_rev2_via.bin)
-    * REV3 [ANSI](https://cdn.discordapp.com/attachments/817767064311431189/912375793127157860/gmmk_tkl_rev3_via_ansi.bin) [ISO](https://cdn.discordapp.com/attachments/817767064311431189/912376425129074688/gmmk_tkl_rev3_via_iso.bin)
+    * REV3 [ANSI](https://cdn.discordapp.com/attachments/817767064311431189/912375793127157860/gmmk_tkl_rev3_via_ansi.bin) [ISO]
+(https://cdn.discordapp.com/attachments/817767064311431189/912376425129074688/gmmk_tkl_rev3_via_iso.bin)
+
+* Compact
+    * REV2 [ISO]()
+    * REV3 [ISO]()
 
 ## Description
 **The keyboard defaults in OpenRGB mode. **To connect it to VIA, you have to switch to VIA mode by FN+Q combo key.****
