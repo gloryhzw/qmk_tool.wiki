@@ -5,6 +5,7 @@ rev4 out since 2021/Nov, SN after SNSS12136 should be REV4.
     * http://www.wch.cn/products/CH555.html
     * http://www.wch.cn/downloads/CH555DS1_PDF.html
     * http://www.wch.cn/downloads/CH555EVT_ZIP.html
+    * https://github.com/HorrorTroll/WCH_CH555
 ![CH555](http://www.wch.cn/uploads/image/20200702/7VsaJvkEJbE2OItdgdUptl1p80JIyD82t79IsBK2.png)
 
 ***
