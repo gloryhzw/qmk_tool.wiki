@@ -1,7 +1,10 @@
 rev4 out since 2021/Nov, SN after SNSS12136 should be REV4.
 
 * maintain 2x 17A SPI RGB controllers as rev3 (nice), but the MCU is changed from sonix 268 to CH555, not supported by Sonix QMK...(pretty bad)
-* 28A = CH555, 8051 MCU, 8KB SRAM, 64KB Flash, pdf http://www.wch.cn/products/CH555.html
+* 28A = CH555, 8051 MCU, 8KB SRAM, 64KB Flash, pdf 
+    * http://www.wch.cn/products/CH555.html
+    * http://www.wch.cn/downloads/CH555DS1_PDF.html
+    * http://www.wch.cn/downloads/CH555EVT_ZIP.html
 ![CH555](http://www.wch.cn/uploads/image/20200702/7VsaJvkEJbE2OItdgdUptl1p80JIyD82t79IsBK2.png)
 
 ***
