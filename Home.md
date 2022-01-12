@@ -1,5 +1,12 @@
 Welcome to the qmk_tool wiki!
 
+GMMK1 QMK support matrix
+| Model | rev1 |rev2 | rev3 |  rev4 |
+| ------------- |----| ------------- |---------| ------|
+| Full  | ❌| ✅  | ✅ | ❌ |
+| TKL  | ❌ | ✅  | ✅| ❌ |
+| Compact | ❌ | ✅  | ✅| ❌|
+
 [GMMK1]
 Revisions
 * rev1: IS31FL3731    , NOT SUPPORTED, red led color only
