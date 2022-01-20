@@ -18,7 +18,7 @@ Revisions
          * It looks like all GMMKs from official website are now rev4 and lots of quality issues reported in reddit...
 
 * SN decode rule (not verified)
-    * ex: SNSS12xwwzzzzz (NEW batches, REV2 or REV3, try REV2 first then REV3)
+    * ex: SNSS12xwwzzzzz (NEW batches, REV2 or REV3, try REV2 first)
         * x: 1: 2021
         * ww: week num
         * zzzzz: id or something
