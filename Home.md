@@ -18,10 +18,13 @@ Revisions
          * It looks like all GMMKs from official website are now rev4 and lots of quality issues reported in reddit...
 
 * SN decode rule (not verified)
-* ex: SNSS12xwwzzzzz
+* ex: SNSS12xwwzzzzz (NEWER batches)
     * x: 1: 2021
     * ww: week num
     * zzzzz: id or something
+* ex: SN201909zzzzzz (OLD batches)
+    * 2019 year
+    * 09 week
 
 [GMMK 2] WestBerry STM32 pin-2-pin and official QMK support, will be a monster if the spec is right.
 
