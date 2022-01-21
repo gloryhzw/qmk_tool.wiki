@@ -11,7 +11,7 @@
 2. Run openocd: openocd -f stlink.cfg -f sonix.cfg (get cfgs from here)
 3. Run dump commmand
 
-24xB dump command
+24x/24xB dump command
 * python3 dump-memory.py 0x1FFF0000 0x1000 org_fw.bin --openocd localhost:4444 --ldr-gadget 0x1FFF0118 --reg1 r4 --reg2 r0
 
 268 dump command
