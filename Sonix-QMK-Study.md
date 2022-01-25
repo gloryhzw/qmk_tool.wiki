@@ -10,7 +10,9 @@
 
 [QMK jumploader]
 1. 0x4 reset vector = 0xcd = _start
-2. `void _start(void) {`
+2. 
+```
+`void _start(void) {`
     `if (!firmware_valid() || bootloader_requested() || boot0_low() || key_held()) {`
         `/* Jump to the embedded bootloader */`
         `void (*recovery)() = (void*)SN32_BOOTLOADER_ADDRESS;`
@@ -20,7 +22,7 @@
         `jump_vector(SECOND_STAGE_VECTOR);  // jump 0x200 for normal boot`
     `}`
 `}`
-
+```
 * Vector table
 https://developer.arm.com/documentation/dui0497/a/the-cortex-m0-processor/exception-model/vector-table
 * Instruction cycles
