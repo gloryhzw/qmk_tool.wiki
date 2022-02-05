@@ -18,7 +18,7 @@
 268 dump command
 * python3 dump-memory.py 0 0x7800 org_fw.bin --openocd localhost:4444 --ldr-gadget 0x1FFF02C4 --reg1 r0 --reg2 r0
 
-### Submit the stock FW
+### Submit FW to Help Community
 
 * https://github.com/SonixQMK/Mechanical-Keyboard-Database/tree/main/stockFWs
 
