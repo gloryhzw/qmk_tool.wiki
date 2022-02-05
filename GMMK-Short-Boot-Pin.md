@@ -1,4 +1,5 @@
 Ideal
+
 Get into bootloader mode to flash fw
 
 Procedure
