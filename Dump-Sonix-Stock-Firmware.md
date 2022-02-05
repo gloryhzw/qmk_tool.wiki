@@ -5,10 +5,11 @@
 1. Install STLINK driver https://www.st.com/en/development-tools/stsw-link009.html
 2. Install openocd https://github.com/xpack-dev-tools/openocd-xpack/releases
 3. Connect STLINK to keyboard https://github.com/smp4488/dk63
+4. script and cfgs here https://github.com/gloryhzw/qmk_tool/tree/main/firmware
 
 ### Steps
 1. Enter bootloader by short boot pin (must for 26x, for 24x/24xB optional)
-2. Run openocd: openocd -f stlink.cfg -f sonix.cfg (get cfgs from here)
+2. Run openocd: openocd -f stlink.cfg -f sonix.cfg
 3. Run dump commmand
 
 24x/24xB dump command
