@@ -1,14 +1,14 @@
-Ideal
+###Ideal
 
 Get into bootloader mode to flash fw
 
-Procedure
+###Procedure
 * Plug out keyboard
 * Short boot pin (BOOT pin to GND pin) by conductive items
 * Plug in keyboard
 * Release boot pin
 
-Boot pin location
+###Boot pin location
 * GMMK FULL
 [click me](https://media.discordapp.net/attachments/817767064311431189/939405933933625424/unknown.png)
 * GMMK TKL
