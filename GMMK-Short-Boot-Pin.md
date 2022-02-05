@@ -1,3 +1,6 @@
+Ideal
+Get into bootloader mode to flash fw
+
 Procedure
 * Plug out keyboard
 * Short boot pin (BOOT pin to GND pin) by conductive items
