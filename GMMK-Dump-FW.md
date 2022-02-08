@@ -18,7 +18,7 @@ Tape wire dump
 U can tape a thin wire on to J3 and J4. NO NEED TO SOLDER!!!
 
 1. connect SWDIO and SWCLK only (connect GND if got issues)
-2. connect BOOT to GND
+2. connect BOOT to GND (boot pin https://github.com/gloryhzw/qmk_tool/wiki/GMMK-Short-Boot-Pin)
 3. insert keyboard USB
 4. release BOOT to GND
 5. insert STLINK USB
