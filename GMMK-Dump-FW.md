@@ -1,4 +1,6 @@
 Follow Paul's guide: https://github.com/PaulGameDev/GMMK_RE
+
+Full
 Pin  | Definition
 ------------- | -------------
 J1| 5V
