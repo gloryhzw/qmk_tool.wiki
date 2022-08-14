@@ -34,6 +34,9 @@ GMMK Full/TKL VIA + OpenRGB all in one solution. Now we have full keyboard confi
     * REV3 [ANSI](https://cdn.discordapp.com/attachments/817767064311431189/912375793127157860/gmmk_tkl_rev3_via_ansi.bin)
 [ISO](https://cdn.discordapp.com/attachments/817767064311431189/912376425129074688/gmmk_tkl_rev3_via_iso.bin)
 
+temp fix
+[REV2 TKL ANSI (debounce 5)](https://discord.com/channels/805578807477534750/811894380600229958/1008338592734646303)
+
 * Compact
     * REV2 [ISO](https://cdn.discordapp.com/attachments/817767064311431189/923924452209750086/gmmk_compact_rev2_via.bin)
     * REV3 [ISO](https://cdn.discordapp.com/attachments/817767064311431189/923924452444635146/gmmk_compact_rev3_via.bin)
