@@ -14,9 +14,10 @@ Action
 * Analyze rgb code
 * Build QMK
 
-Resources
+Research Resources
 
 * Official config program https://wootility.io/
 * Disassembly https://www.techpowerup.com/review/wooting-two-he/4.html
 
+Other Resources
 * Great opensource projects https://github.com/WootingKb/awesome-wooting
