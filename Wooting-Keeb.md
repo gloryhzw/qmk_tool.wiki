@@ -3,7 +3,8 @@ Research
 * Firmware 
   * Latest version json [https://wootility.io//fw/wooting_two_he.json](https://wootility.io/fw/wooting_two_he.json)
   * Latest firmware [https://wootility.io//fw/wooting_two_he.fwr](https://wootility.io/fw/wooting_two_he.fwr)
-        * * Disassembly by cutter https://cutter.re/
+
+        * Disassembly by cutter https://cutter.re/
 
 Action
 
