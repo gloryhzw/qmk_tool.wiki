@@ -13,7 +13,7 @@ Action
 * Flash original firmware with custom utility
 * Analyze scan matrix code
 * Analyze rgb code
-* Build QMK (atxmega not supported yet...)
+* Build QMK (atxmega not supported yet)
 
 Research Resources
 
