@@ -7,7 +7,7 @@ Research
 
 Action
 
-* Connect AVR ISP tool
+* Connect AVR ISP tool [ongoing]
 * Dump bootloader FW and eeprom
 * Flash original firmware with custom utility
 * Analyze scan matrix code
