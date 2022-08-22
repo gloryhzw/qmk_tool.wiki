@@ -8,6 +8,7 @@ Research
 Action
 
 * Connect AVR ISP tool [ongoing]
+  * Purchase PDI programmer HW
 * Dump bootloader FW and eeprom
 * Flash original firmware with custom utility
 * Analyze scan matrix code
