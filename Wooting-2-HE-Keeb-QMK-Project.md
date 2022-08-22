@@ -17,5 +17,6 @@ Action
 Resources
 
 * Official config program https://wootility.io/
-* Great opensource projects https://github.com/WootingKb/awesome-wooting
 * Disassembly https://www.techpowerup.com/review/wooting-two-he/4.html
+
+* Great opensource projects https://github.com/WootingKb/awesome-wooting
