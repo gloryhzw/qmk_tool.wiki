@@ -1,7 +1,18 @@
 Research
+* MCU: AVR ATXMega128A4U: 128KB flash, 2KB eeprom, 8KB SRAM
 * Firmware 
   * Latest version json [https://wootility.io//fw/wooting_two_he.json](https://wootility.io/fw/wooting_two_he.json)
   * Latest firmware [https://wootility.io//fw/wooting_two_he.fwr](https://wootility.io/fw/wooting_two_he.fwr)
+        * Disassembly by cutter https://cutter.re/
+
+Action
+
+* Connect AVR ISP tool
+* Dump bootloader FW and eeprom
+* Flash original firmware with custom utility
+* Analyze scan matrix code
+* Analyze rgb code
+* Build QMK
 
 Resources
 
