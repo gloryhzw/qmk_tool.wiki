@@ -32,3 +32,12 @@ void raw_hid_receive(uint8_t *data, uint8_t length) {
 #endif
 // NEW end 
 ```
+
+5. Comment out this check in common_features.mk
+```
+#ifeq ($(strip $(OPENRGB_ENABLE)), yes)
+#  ifeq ($(strip $(VIA_ENABLE)), yes)
+#    $(error OPENRGB_ENABLE and VIA_ENABLE cannot currently be 'yes' simultaneously)
+#  endif
+#endif
+```
