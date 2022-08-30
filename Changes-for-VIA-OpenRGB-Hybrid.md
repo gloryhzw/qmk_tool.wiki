@@ -2,13 +2,14 @@
 #define VIA_OPENRGB_HYBRID
 
 2. Enable openrgb and via in rules.mk
+```
 OPENRGB_ENABLE = yes
 VIA_ENABLE = yes 
-
+```
 3. Rename raw_hid_receive() to orgb_raw_hid_receive() in quantum/openrgb.c
 
 4. Modify quantum/via.c as follows
-
+```
 // NEW begin
 #ifdef VIA_OPENRGB_HYBRID
 extern uint8_t is_orgb_mode;
@@ -30,3 +31,4 @@ void raw_hid_receive(uint8_t *data, uint8_t length) {
     }        
 #endif
 // NEW end 
+```
