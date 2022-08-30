@@ -41,3 +41,4 @@ Revisions
 
 * GMMK SWD/DUMP: https://github.com/gloryhzw/qmk_tool/wiki/GMMK-Dump-FW
 * TEST SCAN RATE: https://blog.seethis.link/scan-rate-estimator/
+* Fix QMK MSYS crash https://github.com/qmk/qmk_firmware/issues/13416#issuecomment-874362327
