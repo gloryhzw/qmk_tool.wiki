@@ -50,6 +50,9 @@ Note:
 2. V/I/A keys go white in VIA mode for indication.
 3. Try to connect the keyboard directly to PC USB ports if can't connect to VIA.
 
+## Source code
+https://github.com/gloryhzw/qmk_tool/wiki/Changes-for-VIA-OpenRGB-Hybrid
+
 ## Reference
 * Join the discord https://discord.com/channels/805578807477534750/817767064311431189
 * How to use VIA https://www.keychron.com/blogs/archived/how-to-use-via-to-program-your-keyboard
