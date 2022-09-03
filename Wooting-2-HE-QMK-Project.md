@@ -22,3 +22,6 @@ Research Resources
 
 Other Resources
 * Great opensource projects https://github.com/WootingKb/awesome-wooting
+
+* USB features https://gist.github.com/BigBrainAFK/0ba454a1efb43f7cb6301cda8838f432
+* Switch profile https://github.com/ShayBox/WootingProfileSwitcher
